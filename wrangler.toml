@@ -1,0 +1,18 @@
+name = "arus6"
+main = "_worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat_v2"]
+
+# --- Domain sendiri (opsional) ---
+# Cara termudah: dashboard Cloudflare -> Workers & Pages -> arus ->
+# Settings -> Domains & Routes -> Add -> Custom domain.
+# Atau lewat file ini (domain harus sudah ada di akun Cloudflare kamu):
+# routes = [
+#   { pattern = "arus.domainkamu.com", custom_domain = true },
+# ]
+
+# --- Variabel lingkungan (opsional) ---
+# [vars]
+# PRX_BANK_URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/proxyList.txt"
+# KV_PRX_URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/kvProxyList.json"
+# REVERSE_PRX_TARGET = "example.com"

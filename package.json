@@ -1,0 +1,1 @@
+{"description":"Panel akun proxy VLESS/Trojan/Shadowsocks di Cloudflare Workers","devDependencies":{"wrangler":"^4.0.0"},"name":"arus6","scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"type":"module","version":"1.0.0"}
